@@ -171,9 +171,12 @@ def build(data):
     for key, title in [('awards', 'Honors and awards'), ('certificates', 'Courses and certificates')]:
         items = records(data, key)
         if items:
+            intro = paragraphs(data.get('section_intros', {}).get(key, ''))
             content = ''.join(compact_entry(item, draft) for item in items)
             if key == 'certificates':
-                content = f'<details class="certificate-list"><summary>View all certificates ({len(items)})</summary>{content}</details>'
+                content = intro + f'<details class="certificate-list"><summary>View all certificates ({len(items)})</summary>{content}</details>'
+            else:
+                content = intro + content
             entries.append((key, title, content))
     other = ''
     for key, title in [('languages', 'Languages'), ('ultimate_frisbee', 'Ultimate frisbee')]:

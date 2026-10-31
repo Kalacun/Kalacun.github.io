@@ -1,5 +1,8 @@
 {
   "draft": false,
+  "section_intros": {
+    "certificates": "I did several courses besides the university work (mainly HPC research related)."
+  },
   "profile": {
     "name": "Aleksander Kalacun",
     "initials": "AK",
@@ -104,8 +107,8 @@
       "year": "2025",
       "context": "Arnes Research Hackathon",
       "tools": "",
-      "summary": "A molecular-generation prototype combining a pretrained model, graph neural networks, and reinforcement learning to search for candidate molecules under specified chemical conditions. Trained on HPC infrastructure, with results shared on Zenodo.",
-      "contribution": "Led an interdisciplinary team of informatics and medicine students and implemented the learning pipeline. Around 35 teams from universities across Slovenia applied; 28 advanced to the first round, and eight reached the final. Our team placed joint 4th–5th.",
+      "summary": "Led an interdisciplinary team of informatics and medicine students and implemented a molecular-generation prototype combining a pretrained model, graph neural networks, and reinforcement learning to search for candidate molecules under specified chemical conditions. Trained on HPC infrastructure, with results shared on Zenodo. Around 35 teams from universities across Slovenia applied; 28 advanced to the first round, and eight reached the final. Our team placed joint 4th–5th.",
+      "contribution": "",
       "details": "",
       "links": [
         {
@@ -126,13 +129,32 @@
       "year": "",
       "context": "Performance tuning for scientific computing",
       "tools": "",
-      "summary": "An experimental Python tool for benchmarking and tuning execution settings for scientific programs. It preserves program code and inputs, checks outputs, and saves measured configurations for reuse.",
+      "summary": "Developed an experimental Python tool for benchmarking and tuning execution settings for scientific programs (mainly directed towards simulations ran on HPC). It profiles and analyses the running of a program and picks suitable reusable running configuration based on the profiler data that optimizes the program execution while preserving the program code.",
       "contribution": "",
       "details": "",
       "links": [
         {
           "label": "GitHub",
           "url": "https://github.com/Kalacun/simtune"
+        }
+      ]
+    },
+    {
+      "id": "lecture",
+      "example": false,
+      "featured": true,
+      "title": "Scientific Computing Lecture",
+      "year": "2024",
+      "context": "",
+      "tools": "",
+      "summary": "I held a lecture on scientific computing for the 1st class undergrads in computer science.",
+      "contribution": "",
+      "details": "",
+      "links": [
+        {
+          "label": "Presentation slides (Slovene)",
+          "url": "assets/documents/research/Octave.pdf",
+          "aria_label": "Scientific Computing Lecture presentation slides in Slovene (PDF)"
         }
       ]
     },
@@ -246,7 +268,7 @@
       "title": "Student researcher and support engineer",
       "organization": "Vega Supercomputing Department at the Institute of Information Science (IZUM), Maribor",
       "dates": "Apr 2025–Apr 2026",
-      "description": "HPC research and practical projects on a supercomputing cluster.",
+      "description": "HPC research and practical projects on a supercomputing cluster. Projects were part of EuroHPC AI Factories project and SLAIF (Slovenian AI Factory)",
       "links": []
     }
   ],

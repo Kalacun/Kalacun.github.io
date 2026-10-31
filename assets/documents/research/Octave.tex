@@ -1,0 +1,208 @@
+\documentclass{beamer}
+\usetheme{Boadilla}
+\usepackage[utf8]{inputenc}
+\usepackage{listings}
+\usepackage{unicode-math}
+\title{Octave}
+\subtitle{in programiranje v znanstvenem računalništvu}
+\author{Aleksander Kalacun}
+\institute{RIT (FERI)}
+\date{\today}
+\setbeamercovered{transparent}
+
+\begin{document}
+
+\frame{\titlepage}
+
+\frame{\tableofcontents}
+
+\section{O Octave}
+\subsection{Splošno in ozadje}
+\frame
+{
+  \frametitle{Ozadje}
+
+  \begin{itemize}
+  \item<1-> Visoko nivojski jezik (prevajalnik v C++, linearna algebra Fortran)
+  \item<1->Interpreter (podobno python)
+  \item <2->GNU licenca (1994, copy left)
+  \item<3-> Numerična analiza (linearna in nelinearna)
+  \item<3-> problemi iz naravoslovja  
+  \end{itemize}
+}
+\frame{
+\frametitle{Namestitev}
+\begin{itemize}
+\item Mac: Upravljalci paketov v terminalu (Homebrew, Conda, MacPorts)
+\item Linux: skozi standardne namestitvene ukaze (sudo, pacman, zypper etc.)
+\item Windows: .exe s spletne strani
+\item CLI
+\item shranjevanje datotek v .m, funkcij v zunanjih datotekah
+\end{itemize}
+}
+\frame{
+\frametitle{Hitrost}
+\begin{itemize}
+\item <1-> Množenje matric (vektorizacija)
+\item <2-> Optimizirano za računske operacije (JIT)
+\item <2-> Nadzorovanje spomin matematično optimiziran
+\end{itemize}
+}
+\begin{frame}[fragile]
+\frametitle{Demonstracija}
+\begin{lstlisting}
+ n=10000000;
+ aa=linspace(1,n,n);
+ bb=linspace(n,1,n);
+ %resitev z for zanko
+ zzanko = zeros(1, length(aa));
+ tic;
+for i = 1:length(aa)
+    zzanko(i) = aa(i) * bb(i);
+end
+toc;
+%resitev z vektorizacijo
+zvekt=zeros(1, length(aa));
+tic;
+zvekt=aa.*bb;
+toc;
+ \end{lstlisting}
+ \end{frame}
+\frame{
+\frametitle{Alternative}
+\begin{itemize}
+\item Matlab
+\item R
+\item Julia
+\item Python (SciPy, numpy)
+\item Wolfram Mathematica
+\end{itemize}
+}
+\subsection{Vrste problemov}
+
+\frame{
+\frametitle{Problemi}
+\begin{itemize}
+\item Linearna Algebra
+\item Koreni nelinearnih funkcij
+\item Integriranje
+\item Polinimomi
+\item Reševanje verjetnosti z samplingom
+\item Diferencialne enačbe
+\end{itemize}
+}
+\section{Uporaba}
+
+\subsection{Zmogljivosti}
+\frame{
+\frametitle{Osnovne funkcije}
+Turing Complete
+\begin{itemize}
+\item <1->Pogojni stavki
+\item<1-> Zanke
+\item<1-> Spremenljivke
+\item<1-> Funkcije
+\end{itemize}
+
+\onslide<2->{Druge matematične funkcije:}
+\begin{itemize}
+\item<2-> nelinearne enačbe (root, factorial etc.)
+\item<2->Matrike (det, množenje, inverzi, linspace etc.)
+\item<2->Verjetnost (distribucije, rand etc.)
+\end{itemize}
+}
+\section{Reševanje problemov}
+\begin{frame}[fragile]
+\frametitle{Računanje ploščine z Monte Carlo}
+\begin{itemize}
+\item{kompleksna oblika, ni rigorozne metode}
+\item{Obdamo s pravokotnikom (znana ploščina) in naključne točke}
+\item{$\frac{p}{ab}=\frac{m}{n}$, napaka: $\frac{1}{\sqrt{n}}\%$.}
+\item{Primer funkcije: $x^n$, območje: kvadrat 1*1}
+\end{itemize}
+\begin{lstlisting}
+vse=100000;
+n=4;
+tock=0;
+for N=1:vse
+x=rand;
+y=rand;
+if(y<=x^n)
+tock=tock+1;
+end;
+p=tock/N;
+end
+nap=1/sqrt(vse);
+\end{lstlisting}
+\end{frame}
+\frame{
+\frametitle{Statistična analiza na podlagi vzorca za modeliranje}
+\textbf{Binomska porazdelitev}\\
+Uporaba na področju socioloških simulacij.\\
+\textbf{Formulacija problema:} besedilna naloga\\
+V podjetju Jabuk Inc. je 1030 zaposlenih. Izprašali smo 87 zaposlenih ali gredo junija na dopust ali ne.\\Od tega, jih je 59 odgovorilo da gredo na dopust. Kolikšna je verjetnost, da bo podjetje izpolnilo \\naročilo, če za izvedbo potrebuje 720 zaposlenih?\\
+\textbf{Rešitev:} Uporaba binomske distribucije:\\
+$P=\binom{1030}{720}\cdot (\frac{59}{87})^{720}\cdot (1-\frac{59}{87})^{1030-720}$\\
+$P=\sum_{i=720}^{1030}\binom{1030}{720}\cdot (\frac{59}{87})^{i}\cdot (1-\frac{59}{87})^{1030-i}$
+}
+
+ \begin{frame}[fragile]
+ \frametitle{Binomska funkcija}
+ \begin{lstlisting}
+ function [bk]=binom(n,m)
+ if m>n 
+  bk=0;
+ else
+  if m>n/2
+	aa=linspace(m+1,n,n-m);
+	bb=linspace(1,n-m,n-m);
+  else
+	aa=linspace(n-m+1,n,m);
+	bb=linspace(1,m,m);
+  end
+  ab=aa./bb;
+  bk=prod(ab);
+ end 
+end
+ \end{lstlisting}
+ \end{frame}
+  \begin{frame}[fragile]
+ \frametitle{Uporaba funkcije za rešitev naloge}
+ \begin{lstlisting}
+ octave:1> for i=720:1030
+> binom3(1030,i)
+octave:1> odg=0;
+octave:2> for i=720:1030
+> odg=odg+binom3(1030,i)*(59/87)^i*(1-59/87)^(1030-i);
+> end
+octave:3> odg
+odg = 0.080126
+ \end{lstlisting}
+ Vidimo da je odgovor približno $8\%$ možnost.
+ \end{frame}
+\subsection{Navadne diferencialne enačbe}
+\frame{
+\frametitle{Lorenzov sistem}
+\textbf{Formulacija problema:}\\
+$\dot{\mathit{x}} = -10 \mathit{x} + 10 \mathit{y} $\\
+    $\dot{\mathit{y}} = 28 \mathit{x} - \mathit{y} - \mathit{xz} $\\
+   $ \dot{\mathit{z}} = \frac{8}{3}\mathit{z} + \mathit{xy}$\\
+   Za začetne pogoje: $(\mathit{x_{0}, y_{0}, z_{0}})=(1,3,2)$.\\
+   (Poljubne vrednosti)\\
+   }
+  \begin{frame}[fragile]
+  Metoda Livermore Solver za navadne diferencialne enačbe\\
+  \textbf{Octave koda:}\\
+  \begin{lstlisting}
+   octave:1> t=0:0.01:100;
+   octave:2> res=lsode(@(X,t)[-10*X(1)+10*X(2),
+   28*X(1)-X(2)-X(1)*X(3),
+   -8/3*X(3)+X(1)*X(2)],[1,3,2],t);
+   octave:3> plot3(res(:,1),res(:,2),res(:,3));
+   \end{lstlisting}
+\end{frame}
+\begin{frame}[fragile]
+\includegraphics[width=13cm]{/Users/aleks/faks/UPO/Lorenz_slika.png}
+  \end{frame}
+
+\end{document}
