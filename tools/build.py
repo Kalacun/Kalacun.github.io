@@ -154,7 +154,7 @@ def build(data):
     for key, title, items in [('research', 'Published research', published), ('current-research', 'Current research', current)]:
         if items:
             entries.append((key, title, ''.join(research_entry(item, draft, profile['name']) for item in items)))
-    for section_id, title, key in [('work-experience', 'Research and work experience', 'experience'), ('education', 'Education', 'education')]:
+    for section_id, title, key in [('experience', 'Research and work experience', 'experience'), ('education', 'Education', 'education')]:
         items = records(data, key)
         if items:
             entries.append((section_id, title, ''.join(compact_entry(item, draft) for item in items)))
@@ -193,7 +193,7 @@ def build(data):
     if other:
         entries.append(('misc', 'Other Work and Languages', other))
     nav_titles = {'research': 'Published research', 'current-research': 'Current research',
-        'work-experience': 'Research and work experience', 'education': 'Education', 'earlier-research': 'Earlier research',
+        'experience': 'Research and work experience', 'education': 'Education', 'earlier-research': 'Earlier research',
         'projects': 'Other projects', 'certificates': 'Certificates', 'misc': 'Other work and languages'}
     nav = '<a href="#overview">Overview</a>'
     nav += ''.join(f'<a href="#{key}">{nav_titles[key]}</a>' for key, _, _ in entries if key in nav_titles)
