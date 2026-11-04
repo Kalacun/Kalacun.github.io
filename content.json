@@ -1,7 +1,7 @@
 {
   "draft": false,
   "section_intros": {
-    "certificates": "I did several courses besides the university work (mainly HPC research related)."
+    "certificates": "I took several courses alongside my university studies, mainly related to HPC research."
   },
   "profile": {
     "name": "Aleksander Kalacun",
@@ -129,7 +129,7 @@
       "year": "",
       "context": "Performance tuning for scientific computing",
       "tools": "",
-      "summary": "Developed an experimental Python tool for benchmarking and tuning execution settings for scientific programs (mainly directed towards simulations ran on HPC). It profiles and analyses the running of a program and picks suitable reusable running configuration based on the profiler data that optimizes the program execution while preserving the program code.",
+      "summary": "Developed an experimental Python tool for benchmarking and tuning execution settings for scientific programs, particularly simulations run on HPC. It profiles program execution and selects a suitable reusable configuration based on profiler data to optimize execution while preserving the program code.",
       "contribution": "",
       "details": "",
       "links": [
@@ -147,7 +147,7 @@
       "year": "2024",
       "context": "",
       "tools": "",
-      "summary": "I held a lecture on scientific computing for the 1st class undergrads in computer science.",
+      "summary": "I gave a lecture on scientific computing to first-year computer science undergraduates.",
       "contribution": "",
       "details": "",
       "links": [
@@ -268,7 +268,7 @@
       "title": "Student researcher and support engineer",
       "organization": "Vega Supercomputing Department at the Institute of Information Science (IZUM), Maribor",
       "dates": "Apr 2025–Apr 2026",
-      "description": "HPC research and practical projects on a supercomputing cluster. Projects were part of EuroHPC AI Factories project and SLAIF (Slovenian AI Factory)",
+      "description": "HPC research and practical projects on a supercomputing cluster. Projects were part of the EuroHPC AI Factories project and SLAIF (Slovenian AI Factory).",
       "links": []
     }
   ],
@@ -635,6 +635,24 @@
     }
   ],
   "misc": [],
+  "volunteering": [
+    {
+      "example": false,
+      "title": "Tutor",
+      "organization": "Volunteer tutor at the Faculty of Electrical Engineering and Computer Science",
+      "dates": "Oct 2025–present",
+      "description": "I mainly tutor students in mathematics, AI, and data structures and algorithms (DSA).",
+      "links": []
+    },
+    {
+      "example": false,
+      "title": "Local theater",
+      "organization": "Volunteer at the Slovene National Theatre (SNG) in Maribor",
+      "dates": "Summer 2025",
+      "description": "I help in various roles at major events and festivals.",
+      "links": []
+    }
+  ],
   "ultimate_frisbee": [
     {
       "example": false,

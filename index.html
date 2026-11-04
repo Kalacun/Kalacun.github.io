@@ -21,7 +21,7 @@
   <div class="layout">
     <header class="sidebar">
       <div class="photo-widget"><div class="photo-frame"><img data-profile-photo src="assets/portrait.jpg" alt="Portrait of Aleksander Kalacun" width="200" height="236"><div class="photo-fallback" hidden><span aria-hidden="true">AK</span><small>Your portrait here</small></div></div></div>
-      <nav class="page-nav" aria-label="Sections"><a href="#overview">Overview</a><a href="#research">Published research</a><a href="#current-research">Current research</a><a href="#experience">Research experience</a><a href="#education">Education</a><a href="#earlier-research">Earlier research</a><a href="#projects">Other projects</a><a href="#certificates">Certificates</a><a href="#misc">Other</a><a href="#contact">Contact & CV</a></nav>
+      <nav class="page-nav" aria-label="Sections"><a href="#overview">Overview</a><a href="#research">Published research</a><a href="#current-research">Current research</a><a href="#work-experience">Research and work experience</a><a href="#education">Education</a><a href="#earlier-research">Earlier research</a><a href="#projects">Other projects</a><a href="#certificates">Certificates</a><a href="#misc">Other work and languages</a><a href="#contact">Contact & CV</a></nav>
     </header>
     <main id="main-content">
       <section id="overview" class="overview" aria-labelledby="page-title">
@@ -59,13 +59,13 @@
 
       <details><summary>Summary (expand)<span class="sr-only"> for Parameter-Dependent Intervention Pruning in Causal Reinforcement Learning via Tropical Geometry</span></summary><div class="detail-body"><div><h4>Abstract</h4><p>Causal reinforcement learning agents, such as structural causal bandit agents, must not only find a policy that maximizes reward in an uncertain environment but also decide where to intervene: which variables to act on and which to leave to their natural, possibly confounded mechanisms. Causal agents use a three-level hierarchy to interact with their environment: observational, interventional, and counterfactual. Established structural causal bandit methods, such as POMIS, reduce the complexity of searching the intervention set from O(3^k) to O(2^k), where k denotes the number of arms, by using the causal diagram to prune targets that are never optimal. However, the POMIS intervention set deliberately represents the worst case and ignores environment-specific parameter restrictions implied by the available data.</p><p>This paper addresses that gap by introducing a second, parameter-dependent intervention-pruning layer. The problem is transformed into a tropical geometry representation that incorporates the parameters into the optimal-arm decision. The proposed pipeline consists of five steps: (1) calculate the POMIS-reduced arm set from the causal graph G; (2) decompose the environment parameterization using c-factorization and identify a reward distribution; (3) tropicalize the reward distribution; (4) apply parameter-dependent tropical pruning to remove only provably suboptimal arms, certified using a linear program; and (5) choose an action using an online policy for structural causal bandits. In the pruning step, arms are represented by a tropical surrogate in which each monomial dominates the others in the observed tropical rational functions containing the reward distributions.</p><p>The proposed method is policy-agnostic and introduces two variants of structural causal bandit algorithms: the upper confidence bound method PDTP-UCB and the Thompson sampling method PDTP-TS. It applies to environments that satisfy the stated assumptions. We evaluated the approach on synthetic drug-combination benchmarks with k ∈ {3, 4, 6} arms. Across 100 independent runs with a time horizon of T = 10,000, PDTP-UCB reduced the UCB1-on-POMIS assignment-arm set from 12 arms to 2, from 36 to 4, and from 144 to 5, respectively. PDTP-UCB also reduced final cumulative regret relative to UCB1-on-POMIS by a factor of approximately 11 to 19. Replacing the online policy with Thompson sampling improved the results further.</p></div></div></details>
       <div class="entry-updated"></div></div></article></section>
-<section id="experience" aria-labelledby="experience-title"><h2 id="experience-title">Research experience</h2><article class="compact-entry"><div class="entry-heading"><h3>Junior researcher</h3>
+<section id="work-experience" aria-labelledby="work-experience-title"><h2 id="work-experience-title">Research and work experience</h2><article class="compact-entry"><div class="entry-heading"><h3>Junior researcher</h3>
       <span class="entry-year">Oct 2026–present</span></div>
       <p class="metadata">Intelligent Systems Laboratory, Institute of Informatics, University of Maribor</p><p>Independent research and industry-focused projects.</p>
 
       </article><article class="compact-entry"><div class="entry-heading"><h3>Student researcher and support engineer</h3>
       <span class="entry-year">Apr 2025–Apr 2026</span></div>
-      <p class="metadata">Vega Supercomputing Department at the Institute of Information Science (IZUM), Maribor</p><p>HPC research and practical projects on a supercomputing cluster. Projects were part of EuroHPC AI Factories project and SLAIF (Slovenian AI Factory)</p>
+      <p class="metadata">Vega Supercomputing Department at the Institute of Information Science (IZUM), Maribor</p><p>HPC research and practical projects on a supercomputing cluster. Projects were part of the EuroHPC AI Factories project and SLAIF (Slovenian AI Factory).</p>
 
       </article></section>
 <section id="education" aria-labelledby="education-title"><h2 id="education-title">Education</h2><article class="compact-entry"><div class="entry-heading"><h3>BSc in Computer Science and Information Technologies</h3>
@@ -103,13 +103,13 @@
       </article><article class="project-entry" id="hpc-optimization">
       <div class="entry-heading"><h3>Simtune: HPC optimization tool</h3><span class="entry-year"></span></div>
       <p class="metadata">Performance tuning for scientific computing</p>
-      <p>Developed an experimental Python tool for benchmarking and tuning execution settings for scientific programs (mainly directed towards simulations ran on HPC). It profiles and analyses the running of a program and picks suitable reusable running configuration based on the profiler data that optimizes the program execution while preserving the program code.</p>
+      <p>Developed an experimental Python tool for benchmarking and tuning execution settings for scientific programs, particularly simulations run on HPC. It profiles program execution and selects a suitable reusable configuration based on profiler data to optimize execution while preserving the program code.</p>
 
       <div class="resource-links"><a href="https://github.com/Kalacun/simtune">GitHub <span aria-hidden="true">↗</span></a></div>
       </article><article class="project-entry" id="lecture">
       <div class="entry-heading"><h3>Scientific Computing Lecture</h3><span class="entry-year">2024</span></div>
       <p class="metadata"></p>
-      <p>I held a lecture on scientific computing for the 1st class undergrads in computer science.</p>
+      <p>I gave a lecture on scientific computing to first-year computer science undergraduates.</p>
 
       <div class="resource-links"><a href="assets/documents/research/Octave.pdf" aria-label="Scientific Computing Lecture presentation slides in Slovene (PDF)">Presentation slides (Slovene) <span aria-hidden="true">↗</span></a></div>
       </article><article class="project-entry" id="sensai">
@@ -154,7 +154,7 @@
       <p class="metadata">Slovenia</p><p>National scholarship for gifted students.</p>
 
       </article></section>
-<section id="certificates" aria-labelledby="certificates-title"><h2 id="certificates-title">Courses and certificates</h2><details class="certificate-list"><summary>View all certificates (11)</summary><p>I did several courses besides the university work (mainly HPC research related).</p><article class="compact-entry"><div class="entry-heading"><h3>Gray Scott HPC Summer School</h3>
+<section id="certificates" aria-labelledby="certificates-title"><h2 id="certificates-title">Courses and certificates</h2><p>I took several courses alongside my university studies, mainly related to HPC research.</p><details class="certificate-list"><summary>View all certificates (11)</summary><article class="compact-entry"><div class="entry-heading"><h3>Gray Scott HPC Summer School</h3>
       <span class="entry-year">23 Jun–4 Jul 2025</span></div>
       <p class="metadata">Gray Scott School · LAPP / CC-FR</p><p>33 hours of training in programming and optimization for heterogeneous computing architectures.</p>
       <div class="resource-links"><a href="assets/documents/certificates/gray-scott-school-2025.pdf" aria-label="Gray Scott HPC Summer School: certificate in English (PDF)">PDF (English) <span aria-hidden="true">↗</span></a></div>
@@ -199,15 +199,7 @@
       <p class="metadata">EuroCC Slovenia · University of Ljubljana</p><p></p>
 
       </article></details></section>
-<section id="misc" aria-labelledby="misc-title"><h2 id="misc-title">Other</h2><div class="misc-group" id="languages" aria-labelledby="languages-title"><h3 id="languages-title">Languages</h3><div class="language-list"><article class="compact-entry"><div class="entry-heading"><h4>English</h4>
-      <span class="entry-year"></span></div>
-      <p class="metadata">IELTS overall band score: 8.0</p><p>C1 proficiency. Completed the International Baccalaureate (IB) Diploma Programme in English.</p>
-      <div class="resource-links"><a href="assets/documents/certificates/ielts.pdf" aria-label="English: IELTS test results (PDF)">Certificate <span aria-hidden="true">↗</span></a></div>
-      </article><article class="compact-entry"><div class="entry-heading"><h4>German</h4>
-      <span class="entry-year">2024/25</span></div>
-      <p class="metadata">University of Maribor</p><p>Completed a 30-hour German course at B1/B2 level and received a certificate.</p>
-      <div class="resource-links"><a href="assets/documents/certificates/german-b1-b2.pdf" aria-label="German language course (B1/B2): certificate in Slovenian and English (PDF)">Certificate <span aria-hidden="true">↗</span></a></div>
-      </article></div></div><div class="misc-group" id="ultimate-frisbee" aria-labelledby="ultimate-frisbee-title"><h3 id="ultimate-frisbee-title">Ultimate frisbee</h3><article class="compact-entry"><div class="entry-heading"><h4>Coach and board member</h4>
+<section id="misc" aria-labelledby="misc-title"><h2 id="misc-title">Other Work and Languages</h2><div class="misc-group" id="ultimate-frisbee" aria-labelledby="ultimate-frisbee-title"><h3 id="ultimate-frisbee-title">Ultimate frisbee</h3><article class="compact-entry"><div class="entry-heading"><h4>Coach and board member</h4>
       <span class="entry-year">Aug 2026–present</span></div>
       <p class="metadata">Team Cosmo Maribor</p><p>One of three coaches and a member of a five-person board at a club with over 100 members.</p>
 
@@ -215,7 +207,23 @@
       <span class="entry-year">2022–present</span></div>
       <p class="metadata">Team Cosmo Maribor</p><p>Indoor mixed national champion in 2026 (10 teams); fourth place in 2025; youth vice-champion in 2023 and 2024.</p>
 
-      </article></div></section>
+      </article></div><div class="misc-group" id="volunteering" aria-labelledby="volunteering-title"><h3 id="volunteering-title">Volunteering</h3><article class="compact-entry"><div class="entry-heading"><h4>Tutor</h4>
+      <span class="entry-year">Oct 2025–present</span></div>
+      <p class="metadata">Volunteer tutor at the Faculty of Electrical Engineering and Computer Science</p><p>I mainly tutor students in mathematics, AI, and data structures and algorithms (DSA).</p>
+
+      </article><article class="compact-entry"><div class="entry-heading"><h4>Local theater</h4>
+      <span class="entry-year">Summer 2025</span></div>
+      <p class="metadata">Volunteer at the Slovene National Theatre (SNG) in Maribor</p><p>I help in various roles at major events and festivals.</p>
+
+      </article></div><div class="misc-group" id="languages" aria-labelledby="languages-title"><h3 id="languages-title">Languages</h3><div class="language-list"><article class="compact-entry"><div class="entry-heading"><h4>English</h4>
+      <span class="entry-year"></span></div>
+      <p class="metadata">IELTS overall band score: 8.0</p><p>C1 proficiency. Completed the International Baccalaureate (IB) Diploma Programme in English.</p>
+      <div class="resource-links"><a href="assets/documents/certificates/ielts.pdf" aria-label="English: IELTS test results (PDF)">Certificate <span aria-hidden="true">↗</span></a></div>
+      </article><article class="compact-entry"><div class="entry-heading"><h4>German</h4>
+      <span class="entry-year">2024/25</span></div>
+      <p class="metadata">University of Maribor</p><p>Completed a 30-hour German course at B1/B2 level and received a certificate.</p>
+      <div class="resource-links"><a href="assets/documents/certificates/german-b1-b2.pdf" aria-label="German language course (B1/B2): certificate in Slovenian and English (PDF)">Certificate <span aria-hidden="true">↗</span></a></div>
+      </article></div></div></section>
 <section id="contact" aria-labelledby="contact-title"><h2 id="contact-title">Contact & CV</h2><p><a href="mailto:aleksander@kalacun.com">aleksander@kalacun.com</a></p><div class="profile-links"><a href="mailto:aleksander@kalacun.com">Email ↗</a><div class="resource-links"><a href="assets/documents/cv/kalacun-cv.pdf">CV <span aria-hidden="true">↗</span></a><a href="https://github.com/Kalacun">GitHub <span aria-hidden="true">↗</span></a><a href="https://codeberg.org/kalacun">Codeberg <span aria-hidden="true">↗</span></a><a href="https://scholar.google.com/citations?user=TUe8zA0AAAAJ">Google Scholar <span aria-hidden="true">↗</span></a><a href="https://orcid.org/0009-0006-2199-4405">ORCID <span aria-hidden="true">↗</span></a></div></div></section>
       <footer><a href="#overview">Back to top ↑</a></footer>
     </main>

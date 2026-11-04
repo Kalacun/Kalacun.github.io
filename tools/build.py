@@ -21,7 +21,7 @@ STATUSES = {
     "unpublished": ("Unpublished manuscript", "unpublished"),
     "in-progress": ("Work in progress", "ongoing"),
 }
-GROUPS = ("research", "projects", "education", "experience", "awards", "certificates", "languages", "earlier_research", "ultimate_frisbee", "misc")
+GROUPS = ("research", "projects", "education", "experience", "awards", "certificates", "languages", "earlier_research", "ultimate_frisbee", "volunteering", "misc")
 
 
 def esc(value):
@@ -154,10 +154,10 @@ def build(data):
     for key, title, items in [('research', 'Published research', published), ('current-research', 'Current research', current)]:
         if items:
             entries.append((key, title, ''.join(research_entry(item, draft, profile['name']) for item in items)))
-    for key, title in [('experience', 'Research experience'), ('education', 'Education')]:
+    for section_id, title, key in [('work-experience', 'Research and work experience', 'experience'), ('education', 'Education', 'education')]:
         items = records(data, key)
         if items:
-            entries.append((key, title, ''.join(compact_entry(item, draft) for item in items)))
+            entries.append((section_id, title, ''.join(compact_entry(item, draft) for item in items)))
     earlier = ''.join(compact_entry(item, draft, publication=True) for item in records(data, 'earlier_research'))
     if earlier:
         entries.append(('earlier-research', 'Earlier research', '<details open><summary>Research before university</summary>' + earlier + '</details>'))
@@ -179,7 +179,7 @@ def build(data):
                 content = intro + content
             entries.append((key, title, content))
     other = ''
-    for key, title in [('languages', 'Languages'), ('ultimate_frisbee', 'Ultimate frisbee')]:
+    for key, title in [('ultimate_frisbee', 'Ultimate frisbee'), ('volunteering', 'Volunteering'), ('languages', 'Languages')]:
         items = records(data, key)
         if items:
             group_id = key.replace('_', '-')
@@ -191,10 +191,10 @@ def build(data):
                       + group_content + '</div>')
     other += ''.join(compact_entry(item, draft) for item in records(data, 'misc'))
     if other:
-        entries.append(('misc', 'Other', other))
+        entries.append(('misc', 'Other Work and Languages', other))
     nav_titles = {'research': 'Published research', 'current-research': 'Current research',
-        'experience': 'Research experience', 'education': 'Education', 'earlier-research': 'Earlier research',
-        'projects': 'Other projects', 'certificates': 'Certificates', 'misc': 'Other'}
+        'work-experience': 'Research and work experience', 'education': 'Education', 'earlier-research': 'Earlier research',
+        'projects': 'Other projects', 'certificates': 'Certificates', 'misc': 'Other work and languages'}
     nav = '<a href="#overview">Overview</a>'
     nav += ''.join(f'<a href="#{key}">{nav_titles[key]}</a>' for key, _, _ in entries if key in nav_titles)
     nav += '<a href="#contact">Contact & CV</a>'
@@ -277,7 +277,7 @@ def validate(data, publish):
         if not profile.get(key):
             raise ValueError(f'profile.{key} is required.')
     datetime.date.fromisoformat(profile['updated'])
-    ids = {'overview', 'research', 'current-research', 'experience', 'education', 'earlier-research', 'projects', 'awards', 'certificates', 'languages', 'ultimate-frisbee', 'languages-title', 'ultimate-frisbee-title', 'misc', 'contact', 'main-content', 'page-title'}
+    ids = {'overview', 'research', 'current-research', 'experience', 'work-experience', 'education', 'earlier-research', 'projects', 'awards', 'certificates', 'languages', 'ultimate-frisbee', 'volunteering', 'languages-title', 'ultimate-frisbee-title', 'volunteering-title', 'misc', 'contact', 'main-content', 'page-title'}
     urls = [profile.get(key, '') for key in ('cv', 'github', 'codeberg', 'scholar', 'orcid', 'photo')]
     if profile.get('email') and not re.fullmatch(r'[^\s@?<>]+@[^\s@?<>]+\.[^\s@?<>]+', profile['email']):
         raise ValueError('profile.email should contain an email address only.')
