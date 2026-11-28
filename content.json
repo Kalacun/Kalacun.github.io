@@ -72,6 +72,29 @@
       "evaluation": "",
       "next": "",
       "updated": "",
+      "links": [
+        {
+          "label": "Early preprint",
+          "url": "assets/documents/papers/preprint.pdf",
+          "aria_label": "Parameter-Dependent Intervention Pruning in Causal Reinforcement Learning via Tropical Geometry: early preprint (PDF)"
+        }
+      ],
+      "research_summary": ""
+    },
+    {
+      "id": "energy-de-mcu",
+      "example": false,
+      "title": "Joules, Not Evaluations: Energy as a Stopping Criterion for Differential Evolution on a Microcontroller",
+      "authors": "Aleksander Kalacun, Iztok Fister Jr., Dušan Fister",
+      "year": "2026",
+      "status": "in-progress",
+      "venue": "Planned submission to ACM The Genetic and Evolutionary Computation Conference (GECCO) in early 2027",
+      "summary": "",
+      "contribution": "",
+      "abstract": "",
+      "evaluation": "",
+      "next": "",
+      "updated": "",
       "links": [],
       "research_summary": ""
     },
@@ -261,15 +284,32 @@
       "organization": "Intelligent Systems Laboratory, Institute of Informatics, University of Maribor",
       "dates": "Oct 2026–present",
       "description": "Independent research and industry-focused projects.",
-      "links": []
+      "links": [
+        {
+          "label": "Work referral",
+          "url": "assets/documents/certificates/lis.png",
+          "aria_label": "Intelligent Systems Laboratory work referral (PNG)"
+        }
+      ]
     },
     {
       "example": false,
       "title": "Student researcher and support engineer",
       "organization": "Vega Supercomputing Department at the Institute of Information Science (IZUM), Maribor",
       "dates": "Apr 2025–Apr 2026",
-      "description": "HPC research and practical projects on a supercomputing cluster. Projects were part of the EuroHPC AI Factories project and SLAIF (Slovenian AI Factory).",
-      "links": []
+      "description": "HPC research and collaboration with the industry and scientists from fields like chemistry and physics. Projects were part of the EuroHPC AI Factories project and SLAIF (Slovenian AI Factory).",
+      "links": [
+        {
+          "label": "Work referral (April 2025–September 2025)",
+          "url": "assets/documents/certificates/izum1.png",
+          "aria_label": "IZUM work referral April 2025 to September 2025 (PNG)"
+        },
+        {
+          "label": "Work referral (October 2025–April 2026)",
+          "url": "assets/documents/certificates/izum2.png",
+          "aria_label": "IZUM work referral October 2025 to April 2026 (PNG)"
+        }
+      ]
     }
   ],
   "awards": [
@@ -648,7 +688,7 @@
       "example": false,
       "title": "Local theater",
       "organization": "Volunteer at the Slovene National Theatre (SNG) in Maribor",
-      "dates": "Summer 2025",
+      "dates": "Summer 2025–present",
       "description": "I help in various roles at major events and festivals.",
       "links": []
     }
@@ -660,7 +700,13 @@
       "organization": "Team Cosmo Maribor",
       "dates": "Aug 2026–present",
       "description": "One of three coaches and a member of a five-person board at a club with over 100 members.",
-      "links": []
+      "links": [
+        {
+          "label": "Original certificate for sports worker",
+          "url": "assets/documents/certificates/frisbee.pdf",
+          "aria_label": "Sports worker certificate in Slovenian (PDF)"
+        }
+      ]
     },
     {
       "example": false,
