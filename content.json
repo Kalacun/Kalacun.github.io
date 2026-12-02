@@ -558,8 +558,14 @@
       "title": "CFD on HPC – OpenFOAM example",
       "organization": "EuroCC Slovenia · University of Ljubljana",
       "dates": "28-30 Sep 2026",
-      "description": "",
-      "links": []
+      "description": "12-hour course on Computational Fluid Dynamics (CFD). It included basic CFD algorithms, mesh design, and practical assignments on HPC.",
+      "links": [
+        {
+          "label": "PDF (English)",
+          "url": "assets/documents/certificates/Workshop_CFD_AKalacun.pdf",
+          "aria_label": "CFD certificate in English (PDF)"
+        }
+      ]
     }
   ],
   "languages": [
