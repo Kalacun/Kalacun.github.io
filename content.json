@@ -429,15 +429,15 @@
     },
     {
       "example": false,
-      "title": "Profiling AI Software Bootcamp",
-      "organization": "EuroCC · VSC Research Center, TU Wien, and NVIDIA",
-      "dates": "10 Jul 2025",
-      "description": "A 4.5-hour bootcamp on NVIDIA Nsight Systems, GPU profiling, and distributed training, equivalent to 0.25 ECTS.",
+      "title": "CFD on HPC – OpenFOAM example",
+      "organization": "EuroCC Slovenia · University of Ljubljana",
+      "dates": "28-30 Sep 2026",
+      "description": "12-hour course on Computational Fluid Dynamics (CFD). It included basic CFD algorithms, mesh design, and practical assignments on HPC.",
       "links": [
         {
           "label": "PDF (English)",
-          "url": "assets/documents/certificates/ai-profiling-bootcamp.pdf",
-          "aria_label": "Profiling AI Software Bootcamp: certificate in English (PDF)"
+          "url": "assets/documents/certificates/Workshop_CFD_AKalacun.pdf",
+          "aria_label": "CFD certificate in English (PDF)"
         }
       ]
     },
@@ -471,6 +471,20 @@
           "label": "English translation",
           "url": "assets/documents/certificates/translations/cuda-cpp-en.pdf",
           "aria_label": "Fundamentals of Accelerated Computing with Modern CUDA C++: English reference translation (PDF)"
+        }
+      ]
+    },
+    {
+      "example": false,
+      "title": "Profiling AI Software Bootcamp",
+      "organization": "EuroCC · VSC Research Center, TU Wien, and NVIDIA",
+      "dates": "10 Jul 2025",
+      "description": "A 4.5-hour bootcamp on NVIDIA Nsight Systems, GPU profiling, and distributed training, equivalent to 0.25 ECTS.",
+      "links": [
+        {
+          "label": "PDF (English)",
+          "url": "assets/documents/certificates/ai-profiling-bootcamp.pdf",
+          "aria_label": "Profiling AI Software Bootcamp: certificate in English (PDF)"
         }
       ]
     },
@@ -552,20 +566,6 @@
       "dates": "",
       "description": "",
       "links": []
-    },
-    {
-      "example": false,
-      "title": "CFD on HPC – OpenFOAM example",
-      "organization": "EuroCC Slovenia · University of Ljubljana",
-      "dates": "28-30 Sep 2026",
-      "description": "12-hour course on Computational Fluid Dynamics (CFD). It included basic CFD algorithms, mesh design, and practical assignments on HPC.",
-      "links": [
-        {
-          "label": "PDF (English)",
-          "url": "assets/documents/certificates/Workshop_CFD_AKalacun.pdf",
-          "aria_label": "CFD certificate in English (PDF)"
-        }
-      ]
     }
   ],
   "languages": [
