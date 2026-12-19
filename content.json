@@ -638,8 +638,8 @@
       "description": "A study of Shor’s integer-factorization algorithm, from its number-theoretic foundations to its quantum components. We explain the reduction of factoring to order finding, introduce the necessary linear algebra and quantum-computing concepts, and describe quantum period finding using the Fourier transform.",
       "links": [
         {
-          "label": "Scholar",
-          "url": "https://scholar.google.si/citations?view_op=view_citation&hl=sl&user=TUe8zA0AAAAJ&citation_for_view=TUe8zA0AAAAJ:u-x6o8ySG0sC"
+          "label": "Proceedings",
+          "url": "https://mars.dmfa.si/stare_strani/mars2024/clanki/shorov_algoritem.pdf"
         }
       ],
       "research_summary": "",
