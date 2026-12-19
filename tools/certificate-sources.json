@@ -90,7 +90,8 @@
       "public": "assets/documents/certificates/top_5%.pdf",
       "english_in_original": false,
       "sha256": "3985020a6b1d8a87634d20945df92f94c2d2e6ded8f45841e06bf06bd0c351bb",
-      "translation": "assets/documents/certificates/translations/top-5-percent-2026-en.pdf"
+      "translation": "assets/documents/certificates/translations/top-5-percent-2026-en.pdf",
+      "published": false
     },
     {
       "source": "assets/documents/certificates/DinBus.pdf",
@@ -98,6 +99,47 @@
       "english_in_original": false,
       "sha256": "cdbb3a1e59811cf8e1117e3b6d5cdc38708aa6db3ead70cadd7da81cb9ac60c5",
       "translation": "assets/documents/research/DinBus-en.pdf"
+    },
+    {
+      "source": "assets/documents/certificates/dean-award-2026.pdf",
+      "public": "assets/documents/certificates/dean-award-2026.pdf",
+      "english_in_original": false,
+      "sha256": "642ca6269d4c67fb823f62d6fb99001c15dfd0c2cfd07a50976ad699d2f255d2",
+      "translation": "assets/documents/certificates/translations/dean-award-2026-en.pdf"
+    },
+    {
+      "source": "assets/documents/certificates/frisbee.pdf",
+      "public": "assets/documents/certificates/frisbee.pdf",
+      "english_in_original": false,
+      "sha256": "bbf7c2fa0158a1e0c32135855002712bb563af44ee08773885445940666d6840",
+      "translation": "assets/documents/certificates/translations/frisbee-en.pdf"
+    },
+    {
+      "source": "assets/documents/certificates/lis.png",
+      "public": "assets/documents/certificates/lis.png",
+      "english_in_original": false,
+      "sha256": "5425466404db460adbe13a97c38ac99e993706ce2c99411e9c6868941f5fa71f",
+      "translation": "assets/documents/certificates/translations/lis-en.pdf"
+    },
+    {
+      "source": "assets/documents/certificates/izum1.png",
+      "public": "assets/documents/certificates/izum1.png",
+      "english_in_original": false,
+      "sha256": "f27a5c327bf8f6737932065382140e6d89af37f116a67979de45e846574bd67b",
+      "translation": "assets/documents/certificates/translations/izum1-en.pdf"
+    },
+    {
+      "source": "assets/documents/certificates/izum2.png",
+      "public": "assets/documents/certificates/izum2.png",
+      "english_in_original": false,
+      "sha256": "34d6cfb87c030c3a100db27e5a75a8a9bcbe87d66bfdabdeab7fc254c687fedd",
+      "translation": "assets/documents/certificates/translations/izum2-en.pdf"
+    },
+    {
+      "source": "assets/documents/certificates/Workshop_CFD_AKalacun.pdf",
+      "public": "assets/documents/certificates/Workshop_CFD_AKalacun.pdf",
+      "english_in_original": true,
+      "sha256": "0b7c5b6e5b0d723b283dac67903ad461b38bcafb49a7ebc52b5bcd21234bb291"
     }
   ]
 }

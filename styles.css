@@ -32,6 +32,17 @@ main>section>details{border-top:0}
 .interests{font-size:14px;color:var(--muted)}
 .profile-links,.resource-links{display:flex;flex-wrap:wrap;gap:9px 18px;font-size:13px;margin:12px 0}
 .profile-links>.resource-links{display:contents}
+.document-links{display:grid;gap:6px;margin:12px 0;font-size:13px}
+.document-row{display:grid;grid-template-columns:8.5rem repeat(var(--document-columns),minmax(0,1fr));gap:6px 12px;align-items:baseline}
+.document-row-label{color:var(--muted);font-size:12px;font-weight:600}
+.document-row a{min-width:0;overflow-wrap:anywhere}
+.certificate-list .document-links{margin:6px 0 0}
+@media(max-width:36rem){.document-row{grid-template-columns:repeat(var(--document-columns),minmax(0,1fr))}.document-row-label{grid-column:1/-1}}
+.profile-email{margin:.35rem 0 .65rem;font-size:14px;line-height:1.6}
+.profile-email a{display:inline-flex;align-items:baseline;gap:.45rem;max-width:100%;text-decoration:none}
+.profile-email a:hover{text-decoration:underline}
+.profile-email .fa-envelope{flex-shrink:0}
+.profile-email+.profile-links{margin-top:0}
 .overview-list{margin:0}
 .overview-list>div{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:1.2rem;padding:.65rem 0;border-top:1px solid var(--line)}
 dt{font-weight:550}

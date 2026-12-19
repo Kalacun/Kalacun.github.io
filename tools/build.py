@@ -64,16 +64,59 @@ def records(data, key):
     return [item for item in data.get(key, []) if data["draft"] or not item.get("example", False)]
 
 
+def link_icon(label, url):
+    host = urlsplit(url).netloc.lower()
+    if 'github.com' in host:
+        return 'fa-brands fa-github'
+    if 'scholar.google.' in host:
+        return 'fa-brands fa-google-scholar'
+    if 'orcid.org' in host:
+        return 'fa-brands fa-orcid'
+    if 'codeberg.org' in host:
+        return 'fa-solid fa-code-branch'
+    if url.lower().endswith('.pdf') or label.startswith('CV'):
+        return 'fa-regular fa-file-pdf'
+    return 'fa-solid fa-arrow-up-right-from-square'
+
+
+def resource_link(item, draft):
+    label, url = item['label'], item.get('url', '')
+    if url:
+        accessible = f' aria-label="{esc(item["aria_label"])}"' if item.get('aria_label') else ''
+        return f'<a href="{esc(url)}"{accessible}>{esc(label)} <i class="{link_icon(label, url)}" aria-hidden="true"></i></a>'
+    if draft:
+        return f'<span class="pending">{esc(label)} <span class="pending-note">to add</span></span>'
+    return ''
+
+
 def link_list(items, draft, class_name="resource-links"):
-    links = []
-    for item in items:
-        label, url = item["label"], item.get("url", "")
-        if url:
-            accessible = f' aria-label="{esc(item["aria_label"])}"' if item.get('aria_label') else ''
-            links.append(f'<a href="{esc(url)}"{accessible}>{esc(label)} <span aria-hidden="true">↗</span></a>')
-        elif draft:
-            links.append(f'<span class="pending">{esc(label)} <span class="pending-note">to add</span></span>')
-    return f'<div class="{class_name}">{"".join(links)}</div>' if links else ""
+    links = ''.join(resource_link(item, draft) for item in items)
+    return f'<div class="{class_name}">{links}</div>' if links else ''
+
+
+def certificate_links(items, draft):
+    """Present paired original/translation documents in the same column."""
+    pairs, other = [], []
+    i = 0
+    while i < len(items):
+        original = items[i]
+        if (i + 1 < len(items)
+                and original.get('url', '').startswith('assets/documents/certificates/')
+                and not original.get('url', '').startswith('assets/documents/certificates/translations/')
+                and items[i+1].get('url', '').startswith('assets/documents/certificates/translations/')):
+            pairs.append((original, items[i+1]))
+            i += 2
+        else:
+            other.append(original)
+            i += 1
+    if not pairs:
+        return link_list(items, draft)
+    rows = []
+    for col, label in enumerate(('Originals', 'English translations')):
+        links = ''.join(resource_link(pair[col], draft) for pair in pairs)
+        rows.append(f'<div class="document-row"><span class="document-row-label">{label}</span>{links}</div>')
+    return (f'<div class="document-links" style="--document-columns:{len(pairs)}">'
+            + ''.join(rows) + '</div>' + link_list(other, draft))
 
 
 def detail(label, fields, title, opened=True):
@@ -125,8 +168,8 @@ def compact_entry(item, draft, heading_level=3, publication=False):
                       '<ul class="course-list">' + "".join(f'<li>{esc(c)}</li>' for c in courses) + '</ul></details>') if courses else ""
     return f'''<article class="compact-entry"><div class="entry-heading"><h{heading_level}>{esc(item['title'])}</h{heading_level}>
       <span class="entry-year">{esc(item.get('dates', ''))}</span></div>
-      <p class="metadata">{esc(item.get('organization', ''))}</p><p>{esc(item.get('description', ''))}</p>
-      {course_details}{link_list(item.get('links', []), draft)}
+      <p class="metadata">{link_izum(esc(item.get('organization', '')))}</p><p>{esc(item.get('description', ''))}</p>
+      {course_details}{certificate_links(item.get('links', []), draft)}
       {publication_summary(item) if publication else ''}</article>'''
 
 
@@ -136,13 +179,30 @@ def section(section_id, title, content):
     return f'<section id="{section_id}" aria-labelledby="{section_id}-title"><h2 id="{section_id}-title">{title}</h2>{content}</section>'
 
 
-def profile_resources(profile):
+def email_contact(address):
+    display = address.replace('@', ' at ').replace('.', ' dot ')
+    return (f'<p class="profile-email"><a href="mailto:{esc(address)}">'
+            f'<i class="fa-regular fa-envelope" aria-hidden="true"></i> {esc(display)}</a></p>')
+
+def profile_resources(profile, *, include_codeberg=True):
     items = [{'label': label, 'url': profile.get(key, '')} for key, label in [
         ('cv', profile.get('cv_label', 'CV (PDF)')), ('github', 'GitHub'),
         ('codeberg', 'Codeberg'), ('scholar', 'Google Scholar'), ('orcid', 'ORCID')]
-        if profile.get(key)]
-    email = f'<a href="mailto:{esc(profile["email"])}">Email ↗</a>' if profile.get('email') else ''
-    return '<div class="profile-links">' + email + link_list(items, False) + '</div>'
+        if profile.get(key) and (include_codeberg or key != 'codeberg')]
+    email = email_contact(profile['email']) if profile.get('email') else ''
+    return email + '<div class="profile-links">' + link_list(items, False) + '</div>'
+
+
+def link_izum(text):
+    return text.replace('Institute of Information Science (IZUM)',
+                        '<a href="https://izum.si/en/home/">Institute of Information Science (IZUM)</a>')
+
+
+def bio_text(text, link_university=False):
+    text = link_izum(esc(text))
+    if link_university:
+        text = text.replace('University of Maribor', '<a href="https://www.um.si/en/home-page/">University of Maribor</a>', 1)
+    return text
 
 
 def build(data):
@@ -154,7 +214,7 @@ def build(data):
     for key, title, items in [('research', 'Published research', published), ('current-research', 'Current research', current)]:
         if items:
             entries.append((key, title, ''.join(research_entry(item, draft, profile['name']) for item in items)))
-    for section_id, title, key in [('experience', 'Research and work experience', 'experience'), ('education', 'Education', 'education')]:
+    for section_id, title, key in [('experience', 'Research work', 'experience'), ('education', 'Education', 'education')]:
         items = records(data, key)
         if items:
             entries.append((section_id, title, ''.join(compact_entry(item, draft) for item in items)))
@@ -214,14 +274,13 @@ def build(data):
     glance_html = '<h2 class="overview-title">At a glance</h2><dl class="overview-list">' + ''.join(glance) + '</dl>' if glance and profile.get('show_glance', True) else ''
     interest_html = '<h2 class="overview-title">Research interests</h2><p class="interests">' + ' / '.join(esc(item) for item in profile.get('interests', [])) + '</p>' if profile.get('interests') else ''
     resources = profile_resources(profile)
-    contact = f'<p><a href="mailto:{esc(profile["email"])}">{esc(profile["email"])}</a></p>' if profile.get('email') else ''
-    entries.append(('contact', 'Contact & CV', contact + resources))
+    entries.append(('contact', 'Contact & CV', resources))
     tokens = dict(name=esc(profile['name']),
         description=esc('Research, publications, projects, and academic background of ' + profile['name'] + '.'),
         robots='<meta name="robots" content="noindex, nofollow">' if draft else '',
         canonical=f'<link rel="canonical" href="https://{esc(profile["domain"])}/">' if profile.get('domain') else '',
-        portrait=portrait(profile, draft), nav=nav, resources=resources,
-        bio=''.join(f'<p class="bio">{esc(item)}</p>' for item in profile['bio']),
+        portrait=portrait(profile, draft), nav=nav, resources=profile_resources(profile, include_codeberg=False),
+        bio=''.join(f'<p class="bio">{bio_text(item, i == 0)}</p>' for i, item in enumerate(profile['bio'])),
         interests=interest_html, glance=glance_html,
         sections='\n'.join(section(key, title, content) for key, title, content in entries),
         updated=datetime.date.fromisoformat(profile['updated']).strftime('%B %Y'))

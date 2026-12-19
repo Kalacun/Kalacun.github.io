@@ -14,10 +14,10 @@
       "Previously, I worked as a student researcher and support engineer with the Vega supercomputer team at the Institute of Information Science (IZUM). My work focused on HPC research and industry collaboration."
     ],
     "interests": [
+      "Neurosymbolic AI",
       "Causal reinforcement learning",
       "Geometric deep learning",
-      "Scientific computing",
-      "Computational intelligence"
+      "Scientific computing"
     ],
     "availability": "",
     "email": "aleksander@kalacun.com",
@@ -43,7 +43,7 @@
       "authors": "Iztok Fister Jr., Aleksander Kalacun, Iztok Fister",
       "year": "2026",
       "status": "published",
-      "venue": "ACM GECCO Companion 2026, pp. 389–392",
+      "venue": "ACM GECCO (The Genetic and Evolutionary Computation Conference) Companion 2026, pp. 389–392",
       "summary": "A differential evolution method that evolves its mutation operators as short symbolic programs. Successful operators are written back into the algorithm’s source code and retained across restarts, allowing the search strategy itself to adapt. We evaluated the approach against standard differential evolution on five benchmark functions.",
       "contribution": "",
       "abstract": "Although evolving algorithms are based on principles of biological evolution, such as reproduction, mutation, and selection, they still obey the von Neumann principle \"Program = algorithm + data\". These algorithms remain rigid in the sense that their code does not change in computer memory during execution; their evolvability mainly concerns the data they process. In this paper, we introduce a novel variant of differential evolution that can adapt at the code level, overcoming this rigidity. In our proposed method, differential evolution mutation strategies are represented as short symbolic programs. Periodically, the system synthesizes new operators by mutating the top-performing operators through variable swaps, F-scaling, and the addition of difference terms. It merges these operators into a deduplicated library with a size cap and assigns credit based on empirical success using a softmax function. After each phase, the method rewrites its own program by serializing the evolved operator library and the best solution back into its source code and re-executing it, producing heritable, cumulative changes to the program itself. On canonical benchmarks, the optimizer discovers effective, previously absent operators and improves across phases, illustrating a practical path toward structural replication and self-adaptation.",
@@ -85,10 +85,10 @@
       "id": "energy-de-mcu",
       "example": false,
       "title": "Joules, Not Evaluations: Energy as a Stopping Criterion for Differential Evolution on a Microcontroller",
-      "authors": "Aleksander Kalacun, Iztok Fister Jr., Dušan Fister",
+      "authors": "Aleksander Kalacun, Iztok Fister Jr., Dušan Fister, Vili Podgorelec",
       "year": "2026",
       "status": "in-progress",
-      "venue": "Planned submission to ACM The Genetic and Evolutionary Computation Conference (GECCO) in early 2027",
+      "venue": "Planned submission to ACM The Genetic and Evolutionary Computation Conference (GECCO) in January 2027",
       "summary": "",
       "contribution": "",
       "abstract": "",
@@ -105,7 +105,7 @@
       "authors": "Aleksander Kalacun, Iztok Fister Jr.",
       "year": "2025",
       "status": "published",
-      "venue": "IEEE ERK 2025 · pp. 601–604",
+      "venue": "IEEE International Electrotechnical and Computer Science Conference (ERK) 2025 · pp. 601–604",
       "summary": "A GraphRNN-inspired method for coordinating agents in dynamic, partially observed graph environments. It combines recurrent memory, graph convolutional observation encoders, and attention-based communication. We evaluated it against IQL, QMIX, and VDN in custom package-delivery environments, which the study also introduces as benchmarks for multi-agent reinforcement learning.",
       "contribution": "",
       "abstract": "This paper presents a new method for dynamic, partially observed multi-agent Markov decision processes with stochastic elements. We use this formulation to define and simulate real-world problems and represent them as graphs. Existing multi-agent reinforcement learning algorithms struggle in changing environments that lack consistency. The core idea of the proposed algorithm is based on the deep autoregressive model GraphRNN, enabling long-term goal memorization and greater resilience to stochastic changes in the environment. Policy decisions are based on graph convolutional network encoders. Using observations and information communicated by other agents through graph attention network encoders, agents decide on the best next state. To demonstrate the method's capabilities, we implemented new graph-based environments. We used these environments to evaluate multi-agent reinforcement learning algorithms on problems resembling real-world situations, providing an effective benchmark.",
@@ -205,9 +205,9 @@
       "featured": true,
       "title": "Winter-is-coming",
       "year": "2025",
-      "context": "University of Maribor GameJam · first place",
+      "context": "University of Maribor GameJam -- first place",
       "tools": "",
-      "summary": "A game created in three days for the University of Maribor GameJam, where our team placed first among 12 teams. Development is ongoing.",
+      "summary": "A game created in four days for the University of Maribor GameJam, where the team I led placed first among 12 teams. Development is ongoing.",
       "contribution": "",
       "details": "",
       "links": [
@@ -289,6 +289,11 @@
           "label": "Work referral",
           "url": "assets/documents/certificates/lis.png",
           "aria_label": "Intelligent Systems Laboratory work referral (PNG)"
+        },
+        {
+          "label": "Work referral",
+          "url": "assets/documents/certificates/translations/lis-en.pdf",
+          "aria_label": "Intelligent Systems Laboratory work referral: English reference translation (PDF)"
         }
       ]
     },
@@ -300,14 +305,24 @@
       "description": "HPC research and collaboration with the industry and scientists from fields like chemistry and physics. Projects were part of the EuroHPC AI Factories project and SLAIF (Slovenian AI Factory).",
       "links": [
         {
-          "label": "Work referral (April 2025–September 2025)",
+          "label": "Apr–Sep 2025",
           "url": "assets/documents/certificates/izum1.png",
           "aria_label": "IZUM work referral April 2025 to September 2025 (PNG)"
         },
         {
-          "label": "Work referral (October 2025–April 2026)",
+          "label": "Apr–Sep 2025",
+          "url": "assets/documents/certificates/translations/izum1-en.pdf",
+          "aria_label": "IZUM work referral April to September 2025: English reference translation (PDF)"
+        },
+        {
+          "label": "Oct 2025–Sep 2026 (validity)",
           "url": "assets/documents/certificates/izum2.png",
-          "aria_label": "IZUM work referral October 2025 to April 2026 (PNG)"
+          "aria_label": "IZUM work referral valid October 2025 to September 2026 (PNG)"
+        },
+        {
+          "label": "Oct 2025–Sep 2026 (validity)",
+          "url": "assets/documents/certificates/translations/izum2-en.pdf",
+          "aria_label": "IZUM work referral valid October 2025 to September 2026: English reference translation (PDF)"
         }
       ]
     }
@@ -316,17 +331,17 @@
     {
       "example": false,
       "title": "First place at the University of Maribor GameJam",
-      "organization": "University of Maribor",
+      "organization": "Organized by IEEE Student branch and ACM society at University of Maribor",
       "dates": "2026",
-      "description": "Team award for first place among 12 university teams.",
+      "description": "Team award for first place among 12 university teams. I led the team of three.",
       "links": [
         {
-          "label": "Original PDF",
+          "label": "Certificate",
           "url": "assets/documents/certificates/gamejam-first-place.pdf",
           "aria_label": "GameJam first-place award: original certificate in Slovenian (PDF)"
         },
         {
-          "label": "English translation",
+          "label": "Certificate",
           "url": "assets/documents/certificates/translations/gamejam-first-place-en.pdf",
           "aria_label": "GameJam first-place award: English reference translation (PDF)"
         }
@@ -340,18 +355,14 @@
       "description": "Joint 4th–5th place with Team Doner Keez. Around 35 teams from universities across Slovenia applied; 28 advanced to the first round, and eight reached the final.",
       "links": [
         {
-          "label": "Original PDF",
+          "label": "Certificate",
           "url": "assets/documents/certificates/hackathon-2025.pdf",
           "aria_label": "Research Hackathon 2025 participation: original certificate in Slovenian (PDF)"
         },
         {
-          "label": "English translation",
+          "label": "Certificate",
           "url": "assets/documents/certificates/translations/hackathon-2025-en.pdf",
           "aria_label": "Research Hackathon 2025 participation: English reference translation (PDF)"
-        },
-        {
-          "label": "Competition results",
-          "url": "https://hackathon.si/resitve-ekip-2025/"
         }
       ]
     },
@@ -360,25 +371,25 @@
       "title": "Dean’s Award and top 5% distinction",
       "organization": "University of Maribor",
       "dates": "2025, 2026",
-      "description": "Received the Dean’s Award in 2025 for ranking among the top 5% of my first-year cohort. A separate certificate confirms a top 5% ranking in my second year (2025/26).",
+      "description": "Received the Dean’s Award in both 2025 and 2026 for ranking among the top 5% of my cohort. A separate certificate confirms the second-year ranking (2025/26), with an average grade of 10.00/10.",
       "links": [
         {
-          "label": "2026 certificate",
-          "url": "assets/documents/certificates/top_5%.pdf",
-          "aria_label": "Top 5% in the 2025/26 cohort: original certificate in Slovenian (PDF)"
+          "label": "Dean’s Award 2026",
+          "url": "assets/documents/certificates/dean-award-2026.pdf",
+          "aria_label": "Dean’s Award 2026: original certificate in Slovenian (PDF)"
         },
         {
-          "label": "English translation",
-          "url": "assets/documents/certificates/translations/top-5-percent-2026-en.pdf",
-          "aria_label": "Top 5% in the 2025/26 cohort: English reference translation (PDF)"
+          "label": "Dean’s Award 2026",
+          "url": "assets/documents/certificates/translations/dean-award-2026-en.pdf",
+          "aria_label": "Dean’s Award 2026: English reference translation (PDF)"
         },
         {
-          "label": "2025 award",
+          "label": "Dean’s Award 2025",
           "url": "assets/documents/certificates/deans_award_2025.pdf",
           "aria_label": "Dean’s Award 2025: original certificate in Slovenian (PDF)"
         },
         {
-          "label": "English translation",
+          "label": "Dean’s Award 2025",
           "url": "assets/documents/certificates/translations/deans-award-2025-en.pdf",
           "aria_label": "Dean’s Award 2025: English reference translation (PDF)"
         }
@@ -416,12 +427,12 @@
       "description": "A short course worth 1 ECTS, completed with a grade of 10/10.",
       "links": [
         {
-          "label": "Original PDF",
+          "label": "Certificate",
           "url": "assets/documents/certificates/quantum-programming.pdf",
           "aria_label": "Introduction to Quantum Programming: original certificate in Slovenian (PDF)"
         },
         {
-          "label": "English translation",
+          "label": "Certificate",
           "url": "assets/documents/certificates/translations/quantum-programming-en.pdf",
           "aria_label": "Introduction to Quantum Programming: English reference translation (PDF)"
         }
@@ -463,12 +474,12 @@
       "description": "An 8-hour workshop on GPU programming, CUDA kernels and streams, memory optimization, and profiling.",
       "links": [
         {
-          "label": "Original PDF",
+          "label": "Certificate",
           "url": "assets/documents/certificates/cuda-cpp.pdf",
           "aria_label": "Fundamentals of Accelerated Computing with Modern CUDA C++: original certificate in Slovenian (PDF)"
         },
         {
-          "label": "English translation",
+          "label": "Certificate",
           "url": "assets/documents/certificates/translations/cuda-cpp-en.pdf",
           "aria_label": "Fundamentals of Accelerated Computing with Modern CUDA C++: English reference translation (PDF)"
         }
@@ -496,12 +507,12 @@
       "description": "A 5-hour course covering Slurm, environment modules, Docker, and Apptainer.",
       "links": [
         {
-          "label": "Original PDF",
+          "label": "Certificate",
           "url": "assets/documents/certificates/containers-hpc.pdf",
           "aria_label": "Containers on Supercomputers: original certificate in Slovenian (PDF)"
         },
         {
-          "label": "English translation",
+          "label": "Certificate",
           "url": "assets/documents/certificates/translations/containers-hpc-en.pdf",
           "aria_label": "Containers on Supercomputers: English reference translation (PDF)"
         }
@@ -515,12 +526,12 @@
       "description": "A 4-hour workshop covering pandas, Polars, cuDF, data formats, and GPU-based data processing.",
       "links": [
         {
-          "label": "Original PDF",
+          "label": "Certificate",
           "url": "assets/documents/certificates/big-data-python-advanced.pdf",
           "aria_label": "Advanced Big Data Processing in Python: original certificate in Slovenian (PDF)"
         },
         {
-          "label": "English translation",
+          "label": "Certificate",
           "url": "assets/documents/certificates/translations/big-data-python-advanced-en.pdf",
           "aria_label": "Advanced Big Data Processing in Python: English reference translation (PDF)"
         }
@@ -534,12 +545,12 @@
       "description": "A 4-hour workshop on data processing with pandas, efficient data loading and storage, visualization, and analysis.",
       "links": [
         {
-          "label": "Original PDF",
+          "label": "Certificate",
           "url": "assets/documents/certificates/big-data-python-intro.pdf",
           "aria_label": "Introduction to Big Data Processing in Python: original certificate in Slovenian (PDF)"
         },
         {
-          "label": "English translation",
+          "label": "Certificate",
           "url": "assets/documents/certificates/translations/big-data-python-intro-en.pdf",
           "aria_label": "Introduction to Big Data Processing in Python: English reference translation (PDF)"
         }
@@ -708,9 +719,14 @@
       "description": "One of three coaches and a member of a five-person board at a club with over 100 members.",
       "links": [
         {
-          "label": "Original certificate for sports worker",
+          "label": "Sports training certificate",
           "url": "assets/documents/certificates/frisbee.pdf",
-          "aria_label": "Sports worker certificate in Slovenian (PDF)"
+          "aria_label": "Sports training certificate: original in Slovenian (PDF)"
+        },
+        {
+          "label": "Sports training certificate",
+          "url": "assets/documents/certificates/translations/frisbee-en.pdf",
+          "aria_label": "Sports training certificate: English reference translation (PDF)"
         }
       ]
     },

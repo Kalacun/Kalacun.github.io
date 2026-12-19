@@ -235,17 +235,19 @@ class PublicationChecks(unittest.TestCase):
         sources = json.loads((build.ROOT / 'tools/certificate-sources.json').read_text())['originals']
         linked = {link['url'] for key in build.GROUPS for item in self.data.get(key, [])
                   for link in item.get('links', []) if link.get('url')}
-        self.assertEqual(len(sources), 16)
+        self.assertEqual(len(sources), 22)
         for source in sources:
             with self.subTest(source=source['public']):
                 original = build.ROOT / source['public']
                 self.assertEqual(hashlib.sha256(original.read_bytes()).hexdigest(), source['sha256'])
-                self.assertIn(source['public'], linked)
+                if source.get('published', True):
+                    self.assertIn(source['public'], linked)
                 if not source['english_in_original']:
                     translation = source.get('translation') or ('assets/documents/certificates/translations/' + original.stem + '-en.pdf')
-                    self.assertIn(translation, linked)
+                    if source.get('published', True):
+                        self.assertIn(translation, linked)
                     self.assertTrue((build.ROOT / translation).is_file())
-        self.assertEqual(sum(not source['english_in_original'] for source in sources), 10)
+        self.assertEqual(sum(not source['english_in_original'] for source in sources), 15)
 
     def test_language_and_award_documents_stay_out_of_training_section(self):
         rendered = build.build(self.data)
