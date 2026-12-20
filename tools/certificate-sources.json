@@ -140,6 +140,20 @@
       "public": "assets/documents/certificates/Workshop_CFD_AKalacun.pdf",
       "english_in_original": true,
       "sha256": "0b7c5b6e5b0d723b283dac67903ad461b38bcafb49a7ebc52b5bcd21234bb291"
+    },
+    {
+      "source": "assets/documents/certificates/krka-2022.pdf",
+      "public": "assets/documents/certificates/krka-2022.pdf",
+      "english_in_original": false,
+      "sha256": "e56155674ef73c040cc1190a811402ce0e2ce288419fca7c75bf19906304035c",
+      "translation": "assets/documents/certificates/translations/krka-2022-en.pdf"
+    },
+    {
+      "source": "assets/documents/certificates/krka-2024.pdf",
+      "public": "assets/documents/certificates/krka-2024.pdf",
+      "english_in_original": false,
+      "sha256": "b85d37310f014c9a9d76a10963a1e4ff490efbe3026e4b02a91104bca7e43c8c",
+      "translation": "assets/documents/certificates/translations/krka-2024-en.pdf"
     }
   ]
 }

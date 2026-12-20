@@ -30,7 +30,6 @@
     "photo": "assets/portrait.jpg",
     "photo_alt": "Portrait of Aleksander Kalacun",
     "updated": "2026-10-23",
-    "codeberg": "https://codeberg.org/kalacun",
     "cv_source": "",
     "show_glance": false,
     "domain": "kalacun.com"
@@ -105,7 +104,7 @@
       "authors": "Aleksander Kalacun, Iztok Fister Jr.",
       "year": "2025",
       "status": "published",
-      "venue": "IEEE International Electrotechnical and Computer Science Conference (ERK) 2025 · pp. 601–604",
+      "venue": "IEEE International Electrotechnical and Computer Science Conference (ERK) 2025, pp. 601–604",
       "summary": "A GraphRNN-inspired method for coordinating agents in dynamic, partially observed graph environments. It combines recurrent memory, graph convolutional observation encoders, and attention-based communication. We evaluated it against IQL, QMIX, and VDN in custom package-delivery environments, which the study also introduces as benchmarks for multi-agent reinforcement learning.",
       "contribution": "",
       "abstract": "This paper presents a new method for dynamic, partially observed multi-agent Markov decision processes with stochastic elements. We use this formulation to define and simulate real-world problems and represent them as graphs. Existing multi-agent reinforcement learning algorithms struggle in changing environments that lack consistency. The core idea of the proposed algorithm is based on the deep autoregressive model GraphRNN, enabling long-term goal memorization and greater resilience to stochastic changes in the environment. Policy decisions are based on graph convolutional network encoders. Using observations and information communicated by other agents through graph attention network encoders, agents decide on the best next state. To demonstrate the method's capabilities, we implemented new graph-based environments. We used these environments to evaluate multi-agent reinforcement learning algorithms on problems resembling real-world situations, providing an effective benchmark.",
@@ -266,7 +265,7 @@
       "title": "BSc in Computer Science and Information Technologies",
       "organization": "Faculty of Electrical Engineering and Computer Science, University of Maribor",
       "dates": "2024–2027 (expected)",
-      "description": "Average grade: 9.95/10, the highest in my cohort.",
+      "description": "Average grade: 9.95/10, the highest in my cohort of 92.",
       "links": [
         {
           "label": "Transcript of grades",
@@ -392,6 +391,25 @@
           "label": "Dean’s Award 2025",
           "url": "assets/documents/certificates/translations/deans-award-2025-en.pdf",
           "aria_label": "Dean’s Award 2025: English reference translation (PDF)"
+        }
+      ]
+    },
+    {
+      "example": false,
+      "title": "Krka Recognition Award for a Research Project",
+      "organization": "52nd Krka Prizes · Novo mesto, Slovenia",
+      "dates": "2022",
+      "description": "Received a Krka recognition award for a research project on 23 September 2022.",
+      "links": [
+        {
+          "label": "Award certificate",
+          "url": "assets/documents/certificates/krka-2022.pdf",
+          "aria_label": "2022 Krka research recognition: original certificate in Slovenian (PDF)"
+        },
+        {
+          "label": "Award certificate",
+          "url": "assets/documents/certificates/translations/krka-2022-en.pdf",
+          "aria_label": "2022 Krka research recognition: English reference translation (PDF)"
         }
       ]
     },
@@ -623,8 +641,14 @@
           "aria_label": "Chemistry research paper in English (PDF)"
         },
         {
-          "label": "Book of abstracts",
-          "url": "https://www.krkinenagrade.si/media/store/54-KN/FINAL_544004-2024-KN-Krka-prizes-Book-of-abstracts-SI-EN2.pdf"
+          "label": "Award certificate",
+          "url": "assets/documents/certificates/krka-2024.pdf",
+          "aria_label": "2024 Krka research recognition: original certificate in Slovenian (PDF)"
+        },
+        {
+          "label": "Award certificate",
+          "url": "assets/documents/certificates/translations/krka-2024-en.pdf",
+          "aria_label": "2024 Krka research recognition: English reference translation (PDF)"
         }
       ],
       "research_summary": "",

@@ -200,6 +200,50 @@ def sports():
     footer(c,'frisbee.pdf',w,privacy=True);c.showPage();c.save()
 
 
+def krka(year):
+    """Translate the Krka recognition certificate without reproducing signatures or logos."""
+    w, h = A4
+    edition, date = {2022: ('52nd', '23 September 2022'),
+                     2024: ('54th', '27 September 2024')}[year]
+    slug = f'krka-{year}'
+    c = start(slug, f'{edition} Krka Prizes - Recognition for a Research Project')
+    green = '#123b2b'
+    # The green circuit-inspired accent echoes the original's visual hierarchy.
+    c.setStrokeColor(colors.HexColor(green))
+    c.setLineWidth(10)
+    c.setLineCap(1)
+    c.line(48, 82, 48, h-90)
+    for cy in (82, h-90):
+        c.circle(48, cy, 15, stroke=1, fill=0)
+    for y, x_end in ((h-213, 203), (h-320, 290)):
+        path = c.beginPath()
+        path.moveTo(48, y-40); path.lineTo(100, y); path.lineTo(x_end-40, y)
+        path.lineTo(x_end, y+39)
+        c.drawPath(path, stroke=1, fill=0)
+        c.circle(x_end+9, y+48, 13, stroke=1, fill=0)
+    text(c, f'{edition.upper()} KRKA PRIZES', 280, h-65, w-320, 15, green, True)
+    x, width = 126, w-168
+    text(c, NAME.upper(), x, h-365, width, 32, '#3f4542', True, serif=True)
+    text(c, 'receives the', x, h-464, width, 15, INK)
+    text(c, 'Krka Recognition Award for a Research Project', x, h-503, width, 23, green, True, serif=True)
+    roles = [
+        ('Aleš Rotar', 'Chair of the Council of the Krka Prizes Fund' if year == 2022 else
+         'Member of the Management Board and Chair of the Council of the Krka Prizes Fund'),
+        ('Jože Colarič', 'President of the Management Board and Chief Executive Officer of Krka' if year == 2022 else
+         'President of the Management Board and Chief Executive Officer, and Chair of the Honorary Committee of the Krka Prizes'),
+    ]
+    col = (width-18)/2
+    for n, (name, role) in enumerate(roles):
+        left = x + n*(col+18)
+        text(c, name, left, 218, col, 13, INK, True)
+        text(c, role, left, 197, col, 10.5, MUTED, leading=14)
+    text(c, f'Novo mesto, {date}', x, 71, width, 11)
+    if year == 2024:
+        text(c, 'KRKA · 70 years', w-158, 71, 125, 10, green, True)
+    footer(c, slug+'.pdf', w)
+    c.showPage(); c.save()
+
+
 def main():
     register_fonts(); OUTPUT.mkdir(parents=True,exist_ok=True)
     records=json.loads((ROOT/'tools/certificate-translations.json').read_text())
@@ -209,8 +253,8 @@ def main():
         elif record['slug']=='quantum-programming': quantum(record)
     dean(2025,'9.70','20 November 2025','deans-award-2025','deans_award_2025.pdf')
     dean(2026,'10.00','26 November 2026','dean-award-2026','dean-award-2026.pdf')
-    top5(); gamejam(); hackathon(); sports()
-    print('Rendered 11 certificate translations.')
+    top5(); gamejam(); hackathon(); sports(); krka(2022); krka(2024)
+    print('Rendered 13 certificate translations.')
 
 
 if __name__=='__main__': main()
