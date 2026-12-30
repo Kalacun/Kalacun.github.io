@@ -194,7 +194,7 @@ class PublicationChecks(unittest.TestCase):
         self.assertIn('<h3 id="ultimate-frisbee-title">Ultimate frisbee</h3>', other)
         self.assertNotIn('languages', structure.sections)
         self.assertIn('How Many Fractions Are There?', rendered)
-        self.assertIn('Around 35 teams', rendered)
+        self.assertIn('33 teams', rendered)
         self.assertIn('28 advanced to the first round', rendered)
         self.assertIn('eight reached the final', rendered)
 

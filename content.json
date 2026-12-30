@@ -129,7 +129,7 @@
       "year": "2025",
       "context": "Arnes Research Hackathon",
       "tools": "",
-      "summary": "Led an interdisciplinary team of informatics and medicine students and implemented a molecular-generation prototype combining a pretrained model, graph neural networks, and reinforcement learning to search for candidate molecules under specified chemical conditions. Trained on HPC infrastructure, with results shared on Zenodo. Around 35 teams from universities across Slovenia applied; 28 advanced to the first round, and eight reached the final. Our team placed joint 4th–5th.",
+      "summary": "Led an interdisciplinary team of informatics and medicine students and implemented a molecular-generation prototype combining a pretrained model, graph neural networks, and reinforcement learning to search for candidate molecules under specified chemical conditions. Trained on HPC infrastructure, with results shared on Zenodo. 33 teams from universities across Slovenia applied; 28 advanced to the first round, and eight reached the final. Our team placed joint 4th–5th.",
       "contribution": "",
       "details": "",
       "links": [
@@ -349,9 +349,9 @@
     {
       "example": false,
       "title": "Arnes Research Hackathon finalist",
-      "organization": "Team Doner Keez · Syntherra",
+      "organization": "Team Doner Keez, Syntherra",
       "dates": "2025",
-      "description": "Joint 4th–5th place with Team Doner Keez. Around 35 teams from universities across Slovenia applied; 28 advanced to the first round, and eight reached the final.",
+      "description": "Joint 4th–5th place with Team Doner Keez. 33 teams from universities across Slovenia applied; 28 advanced to the first round, and eight reached the final.",
       "links": [
         {
           "label": "Certificate",
@@ -397,7 +397,7 @@
     {
       "example": false,
       "title": "Krka Recognition Award for a Research Project",
-      "organization": "52nd Krka Prizes · Novo mesto, Slovenia",
+      "organization": "52nd Krka Prizes, Novo mesto, Slovenia",
       "dates": "2022",
       "description": "Received a Krka recognition award for a research project on 23 September 2022.",
       "links": [
@@ -426,7 +426,7 @@
     {
       "example": false,
       "title": "Gray Scott HPC Summer School",
-      "organization": "Gray Scott School · LAPP / CC-FR",
+      "organization": "Gray Scott School, LAPP / CC-FR",
       "dates": "23 Jun–4 Jul 2025",
       "description": "33 hours of training in programming and optimization for heterogeneous computing architectures.",
       "links": [
@@ -440,7 +440,7 @@
     {
       "example": false,
       "title": "Introduction to Quantum Programming",
-      "organization": "University of Maribor · Faculty of Electrical Engineering and Computer Science",
+      "organization": "University of Maribor, Faculty of Electrical Engineering and Computer Science",
       "dates": "5 Feb 2025",
       "description": "A short course worth 1 ECTS, completed with a grade of 10/10.",
       "links": [
@@ -459,7 +459,7 @@
     {
       "example": false,
       "title": "CFD on HPC – OpenFOAM example",
-      "organization": "EuroCC Slovenia · University of Ljubljana",
+      "organization": "EuroCC Slovenia, University of Ljubljana",
       "dates": "28-30 Sep 2026",
       "description": "12-hour course on Computational Fluid Dynamics (CFD). It included basic CFD algorithms, mesh design, and practical assignments on HPC.",
       "links": [
@@ -473,7 +473,7 @@
     {
       "example": false,
       "title": "Multi-GPU Programming Bootcamp",
-      "organization": "EuroCC · ACC Cyfronet AGH and NVIDIA",
+      "organization": "EuroCC, ACC Cyfronet AGH and NVIDIA",
       "dates": "17–18 Jun 2025",
       "description": "Single-GPU and multi-GPU optimization, MPI, performance profiling, and hands-on exercises using NVIDIA A100 GPUs.",
       "links": [
@@ -487,7 +487,7 @@
     {
       "example": false,
       "title": "Fundamentals of Accelerated Computing with Modern CUDA C++",
-      "organization": "EuroCC Slovenia · University of Maribor, NVIDIA workshop",
+      "organization": "EuroCC Slovenia, University of Maribor, NVIDIA workshop",
       "dates": "19 Jun 2025",
       "description": "An 8-hour workshop on GPU programming, CUDA kernels and streams, memory optimization, and profiling.",
       "links": [
@@ -506,7 +506,7 @@
     {
       "example": false,
       "title": "Profiling AI Software Bootcamp",
-      "organization": "EuroCC · VSC Research Center, TU Wien, and NVIDIA",
+      "organization": "EuroCC, VSC Research Center, TU Wien, and NVIDIA",
       "dates": "10 Jul 2025",
       "description": "A 4.5-hour bootcamp on NVIDIA Nsight Systems, GPU profiling, and distributed training, equivalent to 0.25 ECTS.",
       "links": [
@@ -520,7 +520,7 @@
     {
       "example": false,
       "title": "Containers on Supercomputers",
-      "organization": "EuroCC Slovenia · University of Ljubljana",
+      "organization": "EuroCC Slovenia, University of Ljubljana",
       "dates": "24 Jun 2025",
       "description": "A 5-hour course covering Slurm, environment modules, Docker, and Apptainer.",
       "links": [
@@ -539,7 +539,7 @@
     {
       "example": false,
       "title": "Advanced Big Data Processing in Python",
-      "organization": "EuroCC Slovenia · University of Maribor",
+      "organization": "EuroCC Slovenia, University of Maribor",
       "dates": "2 Apr 2025",
       "description": "A 4-hour workshop covering pandas, Polars, cuDF, data formats, and GPU-based data processing.",
       "links": [
@@ -558,7 +558,7 @@
     {
       "example": false,
       "title": "Introduction to Big Data Processing in Python",
-      "organization": "EuroCC Slovenia · University of Maribor",
+      "organization": "EuroCC Slovenia, University of Maribor",
       "dates": "31 Mar 2025",
       "description": "A 4-hour workshop on data processing with pandas, efficient data loading and storage, visualization, and analysis.",
       "links": [
@@ -631,7 +631,7 @@
     {
       "example": false,
       "title": "Factors affecting the rate of reaction of benzyl alcohol oxidation with potassium permanganate in nonpolar solvent using crown ethers",
-      "organization": "Aleksander Kalacun (mentor: Natalija Jančič) · 54th Krka Prizes",
+      "organization": "Aleksander Kalacun (mentor: Natalija Jančič), 54th Krka Prizes",
       "dates": "2024",
       "description": "A laboratory study of crown ethers as phase-transfer catalysts in the oxidation of benzyl alcohol. We examined how crown ether concentration and temperature affect the reaction, as part of the 54th Krka Prizes research competition. The project involved more than 30 hours of practical laboratory work.",
       "links": [
@@ -657,7 +657,7 @@
     {
       "example": false,
       "title": "Shor’s Algorithm — A Study",
-      "organization": "Aleksander Kalacun, Matjaž Meža, Jakob Žorž (mentor: Tim Milanez) · DMFA Mathematics Research Bootcamp",
+      "organization": "Aleksander Kalacun, Matjaž Meža, Jakob Žorž (mentor: Tim Milanez), DMFA Mathematics Research Bootcamp",
       "dates": "2024",
       "description": "A study of Shor’s integer-factorization algorithm, from its number-theoretic foundations to its quantum components. We explain the reduction of factoring to order finding, introduce the necessary linear algebra and quantum-computing concepts, and describe quantum period finding using the Fourier transform.",
       "links": [
@@ -672,7 +672,7 @@
     {
       "example": false,
       "title": "Finite Automata",
-      "organization": "Matic Bratina, Aleksander Kalacun, Vasja Žorž (mentor: Nejc Zajc) · DMFA Mathematics Research Bootcamp",
+      "organization": "Matic Bratina, Aleksander Kalacun, Vasja Žorž (mentor: Nejc Zajc), DMFA Mathematics Research Bootcamp",
       "dates": "2023",
       "description": "An introduction to formal languages and finite automata, showing how automata recognize regular languages. The paper covers the pumping lemma, conversion from nondeterministic to deterministic automata, and automaton constructions for operations on languages.",
       "links": [
@@ -687,7 +687,7 @@
     {
       "example": false,
       "title": "Future is Written in Qubits",
-      "organization": "Aleksander Kalacun (mentors: Mitja Osojnik and Marko Jagodič) · 56th Meeting of Young Researchers of Slovenia",
+      "organization": "Aleksander Kalacun (mentors: Mitja Osojnik and Marko Jagodič), 56th Meeting of Young Researchers of Slovenia",
       "dates": "2022",
       "description": "A survey of quantum-computing foundations and applications in optimization, simulation, machine learning, and cryptography. The work includes Qiskit implementations, comparisons with classical methods, and selected experiments on IBM quantum hardware.",
       "links": [
@@ -702,7 +702,7 @@
     {
       "example": false,
       "title": "How Many Fractions Are There? (Koliko je ulomkov?)",
-      "organization": "Aleksander Kalacun and Črt Cigale (mentor: Jožef Senekovič) · 54th Meeting of Young Researchers of Slovenia · Murska Sobota, Slovenia",
+      "organization": "Aleksander Kalacun and Črt Cigale (mentor: Jožef Senekovič), 54th Meeting of Young Researchers of Slovenia, Murska Sobota, Slovenia",
       "dates": "2020",
       "description": "A mathematics project on converting repeating decimals to fractions and classifying fractions by the length of their repeating decimal period. Submitted to the Young Researchers of Slovenia competition, where it received a Gold Award.",
       "links": [
