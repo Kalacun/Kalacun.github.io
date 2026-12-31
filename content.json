@@ -370,7 +370,7 @@
       "title": "Dean’s Award and top 5% distinction",
       "organization": "University of Maribor",
       "dates": "2025, 2026",
-      "description": "Received the Dean’s Award in both 2025 and 2026 for ranking among the top 5% of my cohort. A separate certificate confirms the second-year ranking (2025/26), with an average grade of 10.00/10.",
+      "description": "Received the Dean’s Award in both 2025 and 2026 for ranking among the top 5% of my cohort.",
       "links": [
         {
           "label": "Dean’s Award 2026",
@@ -396,18 +396,28 @@
     },
     {
       "example": false,
-      "title": "Krka Recognition Award for a Research Project",
-      "organization": "52nd Krka Prizes, Novo mesto, Slovenia",
-      "dates": "2022",
-      "description": "Received a Krka recognition award for a research project on 23 September 2022.",
+      "title": "Krka Awards for Research Projects",
+      "organization": "52nd and 54th Krka Prizes, Novo mesto, Slovenia",
+      "dates": "2022, 2024",
+      "description": "Received Krka awards for research on applications of quantum computing in 2022 and crown ethers in chemistry in 2024.",
       "links": [
         {
-          "label": "Award certificate",
+          "label": "Krka Award 2024",
+          "url": "assets/documents/certificates/krka-2024.pdf",
+          "aria_label": "2024 Krka research recognition: original certificate in Slovenian (PDF)"
+        },
+        {
+          "label": "Krka Award 2024",
+          "url": "assets/documents/certificates/translations/krka-2024-en.pdf",
+          "aria_label": "2024 Krka research recognition: English reference translation (PDF)"
+        },
+        {
+          "label": "Krka Award 2022",
           "url": "assets/documents/certificates/krka-2022.pdf",
           "aria_label": "2022 Krka research recognition: original certificate in Slovenian (PDF)"
         },
         {
-          "label": "Award certificate",
+          "label": "Krka Award 2022",
           "url": "assets/documents/certificates/translations/krka-2022-en.pdf",
           "aria_label": "2022 Krka research recognition: English reference translation (PDF)"
         }
@@ -418,7 +428,7 @@
       "title": "Zois Scholarship",
       "organization": "Slovenia",
       "dates": "Since 2020",
-      "description": "National scholarship for gifted students.",
+      "description": "Recipient of the national scholarship for gifted students with outstanding achievements since 2020.",
       "links": []
     }
   ],
@@ -633,7 +643,7 @@
       "title": "Factors affecting the rate of reaction of benzyl alcohol oxidation with potassium permanganate in nonpolar solvent using crown ethers",
       "organization": "Aleksander Kalacun (mentor: Natalija Jančič), 54th Krka Prizes",
       "dates": "2024",
-      "description": "A laboratory study of crown ethers as phase-transfer catalysts in the oxidation of benzyl alcohol. We examined how crown ether concentration and temperature affect the reaction, as part of the 54th Krka Prizes research competition. The project involved more than 30 hours of practical laboratory work.",
+      "description": "A laboratory study of crown ethers as phase-transfer catalysts in the oxidation of benzyl alcohol. We examined how crown ether concentration and temperature affect the reaction, as part of the 54th Krka Prizes research competition.",
       "links": [
         {
           "label": "Paper (English)",
@@ -730,7 +740,7 @@
       "title": "Local theater",
       "organization": "Volunteer at the Slovene National Theatre (SNG) in Maribor",
       "dates": "Summer 2025–present",
-      "description": "I help in various roles at major events and festivals.",
+      "description": "I help at major events and festivals in various roles (ticket checker, scene setter etc.).",
       "links": []
     }
   ],
